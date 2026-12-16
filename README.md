@@ -46,6 +46,10 @@ O arquivo `Lucas_tcc.pdf` na raiz é a versão compilada mais recente do documen
 - Reunião quinzenal com o orientador
 - Entregáveis: relatório de campo (GNSS + drone), rotina de automação documentada, produto técnico final, apresentação e relatório final
 
+## Contribuidor
+
+- [Lucas Valença (@valencalucas)](https://github.com/valencalucas) — autor do TCC.
+
 ## Orientação e contato
 
 - **Orientador:** Prof. Erison Rosa de Oliveira Barros — Professor Adjunto IV, DECART/CTG/UFPE, coordenador do LABAT
