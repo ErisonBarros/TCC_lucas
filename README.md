@@ -1,5 +1,14 @@
 # TCC — Lucas Valença
 
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![LABAT](https://img.shields.io/badge/LABAT-Automa%C3%A7%C3%A3o%20Topogr%C3%A1fica-blue)
+![UFPE](https://img.shields.io/badge/UFPE-DECART%2FCTG-green)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
+![Último commit](https://img.shields.io/github/last-commit/ErisonBarros/TCC_lucas/erison.barros)
+![Tamanho do repositório](https://img.shields.io/github/repo-size/ErisonBarros/TCC_lucas)
+![Licença](https://img.shields.io/github/license/ErisonBarros/TCC_lucas)
+
 Repositório do Trabalho de Conclusão de Curso (TCC) de **Lucas Valença**, desenvolvido no **LABAT — Laboratório de Automação Topográfica** (DECART/CTG/UFPE), sob orientação do Prof. **Erison Rosa de Oliveira Barros**.
 
 > **Tema/título do TCC:** [definir com o orientador]
